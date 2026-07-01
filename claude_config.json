@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "calculator": {
+      "command": "D:\\mcp\\calculator\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\mcp\\calculator\\main.py"
+      ]
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\USER\\Claude",
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "coworkHipaaRestricted": false,
+    "ccdScheduledTasksEnabled": false,
+    "bypassPermissionsGateByAccount": {
+      "1cadcbc1-774f-4ac5-a0e7-05f3c2dfbcb5": false
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkModelAutoFallbackByAccount": {
+      "1cadcbc1-774f-4ac5-a0e7-05f3c2dfbcb5": true
+    },
+    "remoteToolsDeviceName": "desktop-8ruqich",
+    "epitaxyPrefs": {
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "customGroupAssignments": {},
+        "customGroupOrder": {}
+      },
+      "ccd-sessions-filter": {
+        "state": {
+          "selectedProjects": []
+        },
+        "version": 0
+      },
+      "desktop-frame.paneStore.v1": {
+        "state": {
+          "extraPanesByMode": {},
+          "colWeightsByMode": {},
+          "rowSplit": 0.5,
+          "draftNonce": 0
+        },
+        "version": 4
+      }
+    }
+  }
+}
